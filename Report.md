@@ -6,6 +6,7 @@
 ## 3) What design choices exist for the Interface components? 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; HTML and CSS provide us with many design choices for interface components. For example, when starting a game, we could either have a simple button, or we could use CSS to style the button and change its color, font, and size, we could even change these options depending on which browser the user is using to better fit their needs, or we could choose to not even have a button and just begin once the second name is set. These options are not only limited to button options, but they also exist for all types of interfaces that HTML provides. Using them a web developer can customize a website for all different devices and user needs.
 ## 4) What does exception handling mean in a GUI system?
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; In a GUI system exception handling is not only focusing on ensuring that programmed behavior does not malfunction but is also heavily focused on handling unexpected user input. For example, this includes programming logic for users clicking on unexpected aspects of the game (for example pressing start game in the middle of a game) and ensuring that all text boxes are validated to ensure that they are filled with expected data and if not, error messages are displayed.
 ## 5) What does exception handling mean in a GUI system?
 ## 6) What are Model-View-Controller and Model-View-ViewModel? Are either applicable?
 
