@@ -8,6 +8,7 @@
 ## 4) What does exception handling mean in a GUI system?
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; In a GUI system exception handling is not only focusing on ensuring that programmed behavior does not malfunction but is also heavily focused on handling unexpected user input. For example, this includes programming logic for users clicking on unexpected aspects of the game (for example pressing start game in the middle of a game) and ensuring that all text boxes are validated to ensure that they are filled with expected data and if not, error messages are displayed.
 ## 5) Do we require a command-line interface for debugging purposes?
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Yes, having a command-line interface is mandatory for debugging, as there are many functionalities and edge cases which may be very difficult to test using the GUI, only testing them using the GUI would increase development time exponentially. However, a command-line interface would allow everything to be tested individually without the GUI, speeding up the debugging process, and exposing faults in the code earlier.
 ## 6) What are Model-View-Controller and Model-View-ViewModel? Are either applicable?
 
 # Major Innovations
