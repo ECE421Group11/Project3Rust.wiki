@@ -29,9 +29,10 @@ db.games.find().pretty()
 ```
 
 
-### 🛠️ Build with `wasm-pack build`
+### 🛠️ Build with `cargo build` and `wasm-pack build`
 
 ```
+cargo build
 wasm-pack build
 ```
 
