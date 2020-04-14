@@ -10,7 +10,7 @@
 ## 5) Do we require a command-line interface for debugging purposes?
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Yes, having a command-line interface is mandatory for debugging, as there are many functionalities and edge cases which may be very difficult to test using the GUI, only testing them using the GUI would increase development time exponentially. However, a command-line interface would allow everything to be tested individually without the GUI, speeding up the debugging process, and exposing faults in the code earlier.
 ## 6) What are Model-View-Controller and Model-View-ViewModel? Are either applicable?
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Model-View-Controller and Model-View-ViewModel are two methods of handling separation of concern. In Model-View-Controller, there are 3 components that each function fits into, Model, View, and Controller. Model functions represent data structures, View functions represent displaying data, and Controller creates and interacts with data and then passes it to View functions to display. Model-View-ViewModel is very similar, with the difference being that the ViewModel layer contains functions that represent the state of the data rather than controlling the data. With Model-View-ViewModel it is common for a 4th category to exist, named the binder, which assists in filling in the role that the controller plays in the Model-View-Controller model. In our case, our project uses the Model-View-Controller model. Our View is the HTML files we have, which contain all of our visualizations, our model is our data structure and how we represent disks, games, players, etc, and our controller is a combination of the rust and javascript code which control the user's experience.
 # Major Innovations
 
 # Design Rationale
