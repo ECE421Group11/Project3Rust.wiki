@@ -12,10 +12,10 @@
 ## 6) What are Model-View-Controller and Model-View-ViewModel? Are either applicable?
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Model-View-Controller and Model-View-ViewModel are two methods of handling separation of concern. In Model-View-Controller, there are 3 components that each function fits into, Model, View, and Controller. Model functions represent data structures, View functions represent displaying data, and Controller creates and interacts with data and then passes it to View functions to display. Model-View-ViewModel is very similar, with the difference being that the ViewModel layer contains functions that represent the state of the data rather than controlling the data. With Model-View-ViewModel it is common for a 4th category to exist, named the binder, which assists in filling in the role that the controller plays in the Model-View-Controller model. In our case, our project uses the Model-View-Controller model. Our View is the HTML files we have, which contain all of our visualizations, our model is our data structure and how we represent disks, games, players, etc, and our controller is a combination of the rust and javascript code which control the user's experience.
 # Major Innovations
-## 1) Moving the application to web-assembly with Rust
-
-## 2)
-## 3)
+## 1) Moving the application to webassembly with Rust
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Our first major innovation was moving the application over from using the MEAN stack to using Rust and webassembly instead. This involved moving away from node JS and other aspects of the MEAN stack and replacing the functionality with Rust and Webassembly instead.
+## 2) Adding letters to the connect 4 disks
+## 3) Adding a difficulty slider
 # Design Rationale
 
 # Known Errors, Faults, Defects, etc.
