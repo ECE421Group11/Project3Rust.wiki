@@ -14,20 +14,6 @@ git clone https://github.com/ECE421Group11/Project3Rust.git
 cd Project3Rust
 ```
 
-### 📀 Start the database with `mongod`
-
-```
-mongod
-```
-
-### 🔬 Test data in the database with `mongo`
-
-```
-mongo
-use application connect4
-db.games.find().pretty()
-```
-
 
 ### 🛠️ Build with `cargo build` and `wasm-pack build`
 
