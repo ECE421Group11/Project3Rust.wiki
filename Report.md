@@ -15,10 +15,13 @@
 ## 1) Moving the application to webassembly with Rust
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Our first major innovation was moving the application over from using the MEAN stack to using Rust and webassembly instead. This involved moving away from node JS and other aspects of the MEAN stack and replacing the functionality with Rust and Webassembly instead.
 ## 2) Adding letters to the connect 4 disks
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Our second major innovation was providing users 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Our second major innovation was providing users who suffer from colorblindness a method of still being able to play. To do this we have now labeled each disk with an R for Red and a Y for Yellow in connect 4 so that they can still play.
 ## 3) Adding a difficulty slider
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; We have also added a difficulty slider, this allows players to play at various different levels of difficulty, ranging from easy, to normal, to hard.
+## 4) Using an online API based database
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; We have opted to use an online API based database. This allows our application to be run from several different servers at once while maintaining a shared database.
 # Design Rationale
-
+https://jsonbin.io/
 # Known Errors, Faults, Defects, etc.
 
 # Remaining MEAN stack code
