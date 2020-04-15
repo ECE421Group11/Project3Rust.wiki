@@ -15,6 +15,7 @@
 ## 1) Moving the application to webassembly with Rust
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Our first major innovation was moving the application over from using the MEAN stack to using Rust and webassembly instead. This involved moving away from node JS and other aspects of the MEAN stack and replacing the functionality with Rust and Webassembly instead.
 ## 2) Adding letters to the connect 4 disks
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Our second major innovation was providing users 
 ## 3) Adding a difficulty slider
 # Design Rationale
 
