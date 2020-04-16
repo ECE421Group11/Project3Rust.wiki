@@ -27,6 +27,13 @@ https://jsonbin.io/
 # Remaining MEAN stack code
 
 # User Manual
+### Steps
+1. Download/clone the project either from github or the zip provided as submission
+2. Navigate to the project directory and run the command $ wasm-pack build
+3. Navigate to the www dirctory and run the command $ npm install
+4. Still in the www directory run the command $ npm run start 
+5. Navigate to localhost:8080 in your preferred web browser
+6. Enjoy the good times playing your favorite games Connect4 or Toot&Otto
 
 # Video
 
