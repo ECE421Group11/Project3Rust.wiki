@@ -36,5 +36,7 @@ Drawing of the game board and pieces.
 5. Navigate to **localhost:8080** in your preferred web browser
 6. Enjoy the good times playing your favorite games Connect4 or Toot&Otto
 
+### Dependencies
+
 # Video
 
