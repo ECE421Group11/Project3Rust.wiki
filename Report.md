@@ -25,6 +25,7 @@ https://jsonbin.io/
 # Known Errors, Faults, Defects, etc.
 
 # Remaining MEAN stack code
+Drawing of the game board and pieces. 
 
 # User Manual
 ### Steps
