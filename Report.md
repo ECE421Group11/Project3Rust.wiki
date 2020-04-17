@@ -23,7 +23,7 @@
 # Design Rationale
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; We decided to move the web application away from the MEAN stack and into webassembly using RUST, this is to ensure that we have a fast, reliable, and safe method of execution, while reducing the possibility of errors in the code. We also decided to move to an online database, we did this for 2 reasons. Firstly to allow multiple servers to run at once, and secondly, to provide fault tolerance, if one server crashes/dies, our data will not be compromised.
 # Known Errors, Faults, Defects, etc.
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Currently the only known fault is that if a user clicks twice in quick succession on the connect 4 board in human vs human mode, an animation error will occur and the first piece dropped will not be displayed. This defect was also present in the original solution provided.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Currently the only known fault is that if a user clicks twice in quick succession on the connect 4 board in human vs human mode, an animation error will occur and the first piece dropped will not be displayed. This defect was also present in the original solution provided. Also our toot otto computer logic could be improved upon.
 # Remaining MEAN stack code
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The only remaining MEAN stack code is the drawing of the game board and pieces. 
 
