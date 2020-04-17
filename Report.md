@@ -37,4 +37,4 @@
 6. Enjoy the good times playing your favorite games Connect4 or Toot&Otto
 
 # Video
-
+[![Connect4/Toot-Otto Demonstration Video](https://img.youtube.com/vi/rBwjQoU-GxU/0.jpg)](https://www.youtube.com/watch?v=rBwjQoU-GxU)
