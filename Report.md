@@ -18,14 +18,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Our second major innovation was providing users who suffer from colorblindness a method of still being able to play. To do this we have now labeled each disk with an R for Red and a Y for Yellow in connect 4 so that they can still play.
 ## 3) Adding a difficulty slider
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; We have also added a difficulty slider, this allows players to play at various different levels of difficulty, ranging from easy, to normal, to hard.
-## 4) Using an online API based database
+## 4) Using an online API based database (https://jsonbin.io/)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; We have opted to use an online API based database. This allows our application to be run from several different servers at once while maintaining a shared database.
 # Design Rationale
-https://jsonbin.io/
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; We decided to move the web application away from the MEAN stack and into webassembly using RUST, this is to ensure that we have a fast, reliable, and safe method of execution, while reducing the possibility of errors in the code. We also decided to move to an online database, we did this for 2 reasons. Firstly to allow multiple servers to run at once, and secondly, to provide fault tolerance, if one server crashes/dies, our data will not be compromised.
 # Known Errors, Faults, Defects, etc.
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Currently the only known fault is that if a user clicks twice in quick succession on the connect 4 board in human vs human mode, an animation error will occur and the first piece dropped will not be displayed. This defect was also present in the original solution provided.
 # Remaining MEAN stack code
-Drawing of the game board and pieces. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The only remaining MEAN stack code is the drawing of the game board and pieces. 
 
 # User Manual
 ### Steps
@@ -35,8 +35,6 @@ Drawing of the game board and pieces.
 4. Still in the www directory run the command:  **$ npm run start **
 5. Navigate to **localhost:8080** in your preferred web browser
 6. Enjoy the good times playing your favorite games Connect4 or Toot&Otto
-
-### Dependencies
 
 # Video
 
